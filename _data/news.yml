@@ -1,5 +1,7 @@
 # Homepage news items, newest first.
 # date: "MM/YYYY" string; text: inline markdown.
+- date: "12/2026"
+  text: "I will join the [NVIDIA Cosmos](https://www.nvidia.com/en-us/ai/cosmos/) team as an intern starting April 2027. Happy to connect and chat!"
 - date: "09/2026"
   text: "[SENTINEL](https://nu-ideas-lab.github.io/SENTINEL/) has been accepted to [NeurIPS 2026](https://neurips.cc/)."
 - date: "07/2026"
