@@ -7,7 +7,6 @@ excerpt: 'RehearseBot reconstructs observed scenes into physical sandboxes where
 date: 2026-12-15
 venue: 'arXiv preprint'
 badge: 'arXiv'
-selected: true
 authors: 'Jixin Yan, Simon Sinong Zhan, Yiyan Peng, Feishi Wang, Changhe Chen, Xiangyu Shi, Philip Wang, Ruohan Zhang, Manling Li, Qi Zhu'
 paperurl: 'https://arxiv.org/abs/2612.24939'
 projecturl: 'https://rehearsebot.github.io/'
