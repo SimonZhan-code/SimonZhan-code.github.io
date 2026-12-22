@@ -8,7 +8,7 @@ date: 2026-08-20
 venue: 'arXiv preprint'
 badge: 'arXiv'
 selected: true
-authors: 'Yiyan Peng*, Philip Wang*, Simon Sinong Zhan*, Yiqi Lyu, Zhenyang Ni, Jixin Yan, Fiorelli Wong, Ruochen Jiao, Hang Yin, Xinyu Cao, Huajie Shao, Manling Li, Ruohan Zhang, Qi Zhu (*equal contribution)'
+authors: 'Yiyan Peng*, Philip Wang*, Simon Sinong Zhan*†‡, Yiqi Lyu, Zhenyang Ni, Jixin Yan, Fiorelli Wong, Ruochen Jiao, Hang Yin, Xinyu Cao, Huajie Shao, Manling Li, Ruohan Zhang, Qi Zhu† (*equal contribution, †corresponding author, ‡project lead)'
 paperurl: 'https://arxiv.org/abs/2608.17386'
 codeurl: 'https://github.com/NU-IDEAS-Lab/ManiGuard'
 projecturl: 'https://nu-ideas-lab.github.io/ManiGuard/'
@@ -26,4 +26,4 @@ citation: '@misc{peng2026maniguard,
 Foundation-model policies for robotic manipulation are advancing rapidly on task success, but rigorous evaluation of whether they succeed safely is still lacking. ManiGuard is a specification-grounded framework for evaluating and improving the safety of foundation-model manipulation. ManiGuard-Bench organizes six contact-rich household task families into 200 base tasks along a skill × constraint taxonomy, with safety specified independently of task success, and evaluates each under one in-distribution and four out-of-distribution perturbations (1,000 scenarios). A paired trajectory-generation pipeline provides 8,000 safety-annotated demonstrations for improving policy safety.
 
 
-**Authors:** Yiyan Peng*, Philip Wang*, Simon Sinong Zhan*, Yiqi Lyu, Zhenyang Ni, Jixin Yan, Fiorelli Wong, Ruochen Jiao, Hang Yin, Xinyu Cao, Huajie Shao, Manling Li, Ruohan Zhang, Qi Zhu (*equal contribution)
+**Authors:** Yiyan Peng\*, Philip Wang\*, Simon Sinong Zhan\*†‡, Yiqi Lyu, Zhenyang Ni, Jixin Yan, Fiorelli Wong, Ruochen Jiao, Hang Yin, Xinyu Cao, Huajie Shao, Manling Li, Ruohan Zhang, Qi Zhu† (\*equal contribution, †corresponding author, ‡project lead)

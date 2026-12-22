@@ -7,7 +7,7 @@ excerpt: 'RehearseBot reconstructs observed scenes into physical sandboxes where
 date: 2026-12-15
 venue: 'arXiv preprint'
 badge: 'arXiv'
-authors: 'Jixin Yan, Simon Sinong Zhan, Yiyan Peng, Feishi Wang, Changhe Chen, Xiangyu Shi, Philip Wang, Ruohan Zhang, Manling Li, Qi Zhu'
+authors: 'Jixin Yan, Simon Sinong Zhan†, Yiyan Peng, Feishi Wang, Changhe Chen, Xiangyu Shi, Philip Wang, Ruohan Zhang, Manling Li, Qi Zhu (†corresponding author)'
 paperurl: 'https://arxiv.org/abs/2612.24939'
 projecturl: 'https://rehearsebot.github.io/'
 xurl: 'https://x.com/jixinyan831/status/2130813900249583786'
@@ -25,4 +25,4 @@ citation: '@misc{yan2026rehearsebot,
 RehearseBot is a multi-agent framework that reconstructs observed scenes into physical sandboxes, where a robot rehearses a program, predicts its outcome, and receives feedback before acting. A shared formal task specification unifies task-relevant modeling, deterministic checks of task conditions and safety constraints during rehearsal, and vision-corroborated progress assessment. On eight long-horizon tasks, it achieves 75% task success versus 40% for the strongest baseline; on ManiGuard, it achieves 68.3% safe success versus 11.7% for the best fine-tuned policy.
 
 
-**Authors:** Jixin Yan, Simon Sinong Zhan, Yiyan Peng, Feishi Wang, Changhe Chen, Xiangyu Shi, Philip Wang, Ruohan Zhang, Manling Li, Qi Zhu
+**Authors:** Jixin Yan, Simon Sinong Zhan†, Yiyan Peng, Feishi Wang, Changhe Chen, Xiangyu Shi, Philip Wang, Ruohan Zhang, Manling Li, Qi Zhu (†corresponding author)
